@@ -1,0 +1,40 @@
+{
+  "name": "kickoff-mastra2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start",
+    "template:browsing-agent:test": "echo \"Error: no test specified\" && exit 1",
+    "template:browsing-agent:dev": "mastra dev",
+    "template:browsing-agent:build": "mastra build",
+    "template:browsing-agent:start": "mastra start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^2.0.29",
+    "@browserbasehq/stagehand": "^2.5.3",
+    "@mastra/core": "^0.24.1",
+    "@mastra/evals": "^0.14.4",
+    "@mastra/libsql": "^0.16.2",
+    "@mastra/loggers": "^0.10.19",
+    "@mastra/memory": "^0.15.11",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "dotenv": "^17.2.1",
+    "mastra": "^0.18.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {}
+}
